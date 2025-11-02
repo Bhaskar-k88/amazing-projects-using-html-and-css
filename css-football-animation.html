@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      background-color: blanchedalmond;
+    }
+       .box1{
+        width: 300px;
+        height: 50px;
+        background-color: black;
+       }
+
+        .box2{
+        width: 300px;
+        height: 50px;
+        position: relative;
+        top: -50px;
+        left: 500px;
+        background-color: blue;
+       }
+
+       .box3{
+           width: 400px;
+           height: 50px;
+           position: relative;
+           top: 430px;
+           left: 200px;
+           background-color: yellow;
+       }
+
+        .box4{
+           width: 400px;
+           height: 50px;
+           position: relative;
+           top: 380px;
+           left: 700px;
+           background-color: green;
+       }
+
+        .box5{
+        width: 300px;
+        height: 50px;
+        position: relative;
+        top: -200px;
+        left: 1050px;
+        background-color: hotpink;
+       }
+
+
+       .ball{
+        width: 50px;
+        height: 50px;
+        border: 2px solid black;
+        border-radius: 100%;
+        position: relative;
+                top: 100px;
+        left: 100px;
+        background-color: red;
+        animation: football 3s ease-in 0ms infinite forwards;
+      } 
+
+      @keyframes football {
+        0%{
+                   top: 100px;
+        left: 100px;
+        }
+
+        30%{
+             top: 530px;
+             left: 300px;
+        }
+
+        30%{
+            top: 530px;
+             left: 300px;
+        }
+        
+        40%{
+             top: 100px;
+             left: 600px;
+        }
+
+        60%{
+            top: 530px;
+            left: 800px;
+        }
+
+        80%{
+          top: 100px;
+          left: 1200px;
+        }
+
+        
+
+      }
+            
+  </style>
+</head>
+<body>
+  <div class="ball"></div>
+     <div class="box1"></div>
+     <div class="box2"></div>
+     <div class="box3"></div>
+     <div class="box4"></div>
+     <div class="box5"></div>
+</body>
+</html>
